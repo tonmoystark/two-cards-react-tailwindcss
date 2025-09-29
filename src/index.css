@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-gray-600 flex items-center text-white justify-center min-h-screen;
+  }
+}
